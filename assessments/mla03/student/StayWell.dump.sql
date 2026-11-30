@@ -72,6 +72,21 @@ LOCK TABLES `OWNER` WRITE;
 INSERT INTO `OWNER` VALUES ('AK102','Aksoy','Ceyda','411 Griffin Rd.','Seattle','WA','98131'),('BI109','Bianchi','Nicole','7990 Willow Dr.','New York','NY','10005'),('BU106','Burke','Ernest','613 Old Pleasant St.','Twin Falls','ID','83303'),('CO103','Cole','Meerab','9486 Circle Ave.','Olympia','WA','98506'),('JO110','Jones','Ammarah','730 Military Ave.','Seattle','WA','98126'),('KO104','Kowalczyk','Jakub','7431 S. Bishop St.','Bellingham','WA','98226'),('LO108','Lopez','Janine','9856 Pumpkin Hill Ln.','Everett','WA','98213'),('MO100','Moore','Elle-May','8006 W. Newport Ave.','Reno','NV','89508'),('PA101','Patel','Makesh','7337 Sheffield St.','Seattle','WA','98119'),('RE107','Redman','Seth','7681 Fordham St.','Seattle','WA','98119'),('SI105','Sims','Haydon','527 Primrose Rd.','Portland','OR','97203');
 /*!40000 ALTER TABLE `OWNER` ENABLE KEYS */;
 UNLOCK TABLES;
+/*!50003 SET @saved_cs_client      = @@character_set_client */ ;
+/*!50003 SET @saved_cs_results     = @@character_set_results */ ;
+/*!50003 SET @saved_col_connection = @@collation_connection */ ;
+/*!50003 SET character_set_client  = utf8mb4 */ ;
+/*!50003 SET character_set_results = utf8mb4 */ ;
+/*!50003 SET collation_connection  = utf8mb4_unicode_ci */ ;
+/*!50003 SET @saved_sql_mode       = @@sql_mode */ ;
+/*!50003 SET sql_mode              = 'IGNORE_SPACE,ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION' */ ;
+DELIMITER ;;
+/*!50003 CREATE*/ /*!50017 DEFINER=`root`@`localhost`*/ /*!50003 TRIGGER `state_insert` BEFORE INSERT ON `OWNER` FOR EACH ROW SET NEW.STATE = UPPER(NEW.STATE) */;;
+DELIMITER ;
+/*!50003 SET sql_mode              = @saved_sql_mode */ ;
+/*!50003 SET character_set_client  = @saved_cs_client */ ;
+/*!50003 SET character_set_results = @saved_cs_results */ ;
+/*!50003 SET collation_connection  = @saved_col_connection */ ;
 
 --
 -- Table structure for table `PROPERTY`
@@ -199,4 +214,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30 18:50:23
+-- Dump completed on 2026-11-30 18:51:08
