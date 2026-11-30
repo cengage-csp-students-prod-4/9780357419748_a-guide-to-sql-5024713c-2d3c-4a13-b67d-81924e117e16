@@ -1,0 +1,6 @@
+
+Status: PASSED!
+Check: 1
+Test: **Task 5:** Create the `DISPLAY_PROPERTY_OWNER` procedure
+Reason: The query returned the expected results.None
+Timestamp: 2026-11-30 16:02:11.242068
