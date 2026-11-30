@@ -69,7 +69,7 @@ CREATE TABLE `OWNER` (
 
 LOCK TABLES `OWNER` WRITE;
 /*!40000 ALTER TABLE `OWNER` DISABLE KEYS */;
-INSERT INTO `OWNER` VALUES ('AK102','Aksoy','Ceyda','411 Griffin Rd.','Seattle','WA','98131'),('BI109','Bianchi','Nicole','7990 Willow Dr.','New York','NY','10005'),('BU106','Burke','Ernest','613 Old Pleasant St.','Twin Falls','ID','83303'),('CO103','Cole','Meerab','9486 Circle Ave.','Olympia','WA','98506'),('JO110','Jones','Ammarah','730 Military Ave.','Seattle','WA','98126'),('KO104','Kowalczyk','Jakub','7431 S. Bishop St.','Bellingham','WA','98226'),('LO108','Lopez','Janine','9856 Pumpkin Hill Ln.','Everett','WA','98213'),('MO100','Moore','Elle-May','8006 W. Newport Ave.','Reno','NV','89508'),('PA101','Patel','Makesh','7337 Sheffield St.','Seattle','WA','98119'),('RE107','Redman','Seth','7681 Fordham St.','Seattle','WA','98119'),('SI105','Sims','Haydon','527 Primrose Rd.','Portland','OR','97203');
+INSERT INTO `OWNER` VALUES ('AK102','Aksoy','Ceyda','411 Griffin Rd.','Seattle','WA','98131'),('BI109','Bianchi','Nicole','7990 Willow Dr.','New York','NY','10005'),('BU106','Burke','Ernest','613 Old Pleasant St.','Twin Falls','ID','83303'),('CO103','Cole','Meerab','9486 Circle Ave.','Olympia','WA','98506'),('JO110','Jones','Ammarah','730 Military Ave.','Seattle','WA','98126'),('KO104','Kowalczyk','Jakub','7431 S. Bishop St.','Bellingham','WA','98226'),('LO108','Lopez','Janine','9856 Pumpkin Hill Ln.','Everett','WA','98213'),('MO100','Moore','Elle-May','8006 W. Newport Ave.','Reno','NV','89508'),('PA101','Patel','Makesh','7337 Sheffield St.','Seattle','WA','98119'),('RE107','Redman','Seth','7681 Fordham St.','Seattle','WA','98119'),('SA100','Sam','Afyouni','100 Hello St','Anytown','MA','55555'),('SI105','Sims','Haydon','527 Primrose Rd.','Portland','OR','97203');
 /*!40000 ALTER TABLE `OWNER` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -240,4 +240,4 @@ DELIMITER ;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30 16:01:33
+-- Dump completed on 2026-11-30 16:03:07
