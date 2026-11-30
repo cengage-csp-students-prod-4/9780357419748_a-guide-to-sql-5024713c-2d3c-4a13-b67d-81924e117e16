@@ -16,24 +16,6 @@
 /*!40111 SET @OLD_SQL_NOTES=@@SQL_NOTES, SQL_NOTES=0 */;
 
 --
--- Temporary view structure for view `COLOMBIA_CITY_PROPERTY`
---
-
-DROP TABLE IF EXISTS `COLOMBIA_CITY_PROPERTY`;
-/*!50001 DROP VIEW IF EXISTS `COLOMBIA_CITY_PROPERTY`*/;
-SET @saved_cs_client     = @@character_set_client;
-/*!50503 SET character_set_client = utf8mb4 */;
-/*!50001 CREATE VIEW `COLOMBIA_CITY_PROPERTY` AS SELECT 
- 1 AS `PROPERTY_ID`,
- 1 AS `ADDRESS`,
- 1 AS `SQR_FT`,
- 1 AS `BDRMS`,
- 1 AS `FLOORS`,
- 1 AS `MONTHLY_RENT`,
- 1 AS `OWNER_NUM`*/;
-SET character_set_client = @saved_cs_client;
-
---
 -- Table structure for table `OFFICE`
 --
 
@@ -205,24 +187,6 @@ UNLOCK TABLES;
 --
 -- Dumping routines for database 'StayWell'
 --
-
---
--- Final view structure for view `COLOMBIA_CITY_PROPERTY`
---
-
-/*!50001 DROP VIEW IF EXISTS `COLOMBIA_CITY_PROPERTY`*/;
-/*!50001 SET @saved_cs_client          = @@character_set_client */;
-/*!50001 SET @saved_cs_results         = @@character_set_results */;
-/*!50001 SET @saved_col_connection     = @@collation_connection */;
-/*!50001 SET character_set_client      = utf8mb4 */;
-/*!50001 SET character_set_results     = utf8mb4 */;
-/*!50001 SET collation_connection      = utf8mb4_unicode_ci */;
-/*!50001 CREATE ALGORITHM=UNDEFINED */
-/*!50013 DEFINER=`root`@`localhost` SQL SECURITY DEFINER */
-/*!50001 VIEW `COLOMBIA_CITY_PROPERTY` AS select `PROPERTY`.`PROPERTY_ID` AS `PROPERTY_ID`,`PROPERTY`.`ADDRESS` AS `ADDRESS`,`PROPERTY`.`SQR_FT` AS `SQR_FT`,`PROPERTY`.`BDRMS` AS `BDRMS`,`PROPERTY`.`FLOORS` AS `FLOORS`,`PROPERTY`.`MONTHLY_RENT` AS `MONTHLY_RENT`,`PROPERTY`.`OWNER_NUM` AS `OWNER_NUM` from `PROPERTY` where (`PROPERTY`.`OFFICE_NUM` = 1) */;
-/*!50001 SET character_set_client      = @saved_cs_client */;
-/*!50001 SET character_set_results     = @saved_cs_results */;
-/*!50001 SET collation_connection      = @saved_col_connection */;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
 
 /*!40101 SET SQL_MODE=@OLD_SQL_MODE */;
@@ -233,4 +197,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-30 18:46:04
+-- Dump completed on 2026-11-30 18:46:41
