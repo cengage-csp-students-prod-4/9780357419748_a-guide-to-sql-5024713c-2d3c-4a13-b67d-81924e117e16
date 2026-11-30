@@ -1,0 +1,6 @@
+
+Status: PASSED!
+Check: 1
+Test: **Task 7:** Create the `ADD_INVOICE` procedure to add rows to the `INVOICE` table
+Reason: The query returned the expected results.None
+Timestamp: 2026-11-30 15:37:33.936656
