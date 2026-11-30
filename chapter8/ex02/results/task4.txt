@@ -1,0 +1,7 @@
+
+Status: FAILED!
+Check: 1
+Test: **Task 4:** Create the `DISPLAY_OWNER` procedure
+Reason: The following error is preventing tests from completing: 1305 (42000): PROCEDURE StayWell.DISPLAY_OWNER does not exist
+Error : ProgrammingError - 1305 (42000): PROCEDURE StayWell.DISPLAY_OWNER does not exist
+Timestamp: 2026-11-30 15:55:07.563037
