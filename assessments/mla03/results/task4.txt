@@ -1,0 +1,6 @@
+
+Status: PASSED!
+Check: 1
+Test: Alter the `PROPERTY` table by changing the `OWNER_NUM` field to refer to the `OWNER` table
+Reason: The query returned the expected results.None
+Timestamp: 2026-11-30 18:47:54.687972
